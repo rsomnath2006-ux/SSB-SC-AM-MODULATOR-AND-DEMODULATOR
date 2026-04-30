@@ -62,9 +62,12 @@ To write a program to perform SSBSC modulation and demodulation using SCI LAB an
 # MODEL GRAPH: 
 <img width="747" height="338" alt="image" src="https://github.com/user-attachments/assets/1293e0fa-4b3a-45f6-9514-294977ddaf36" />
 
-# TABULATION:
+# OUTPUT WAVEFORM:
+<img width="1529" height="970" alt="SSBSC graph" src="https://github.com/user-attachments/assets/25d2362b-d4a3-4564-bead-e03bcef4672e" />
 
-# GRAPH:
+# TABULATION:
+<img width="1600" height="901" alt="SSBSC Modulation table" src="https://github.com/user-attachments/assets/2f0f35fb-3f76-4cce-a2ed-72b58e800fb7" />
+
 
 # RESULT:
 Thus, the SSB-SC-AM Modulation and Demodulation is experimentally done and the output is verified.
