@@ -58,7 +58,31 @@ To write a program to perform SSBSC modulation and demodulation using SCI LAB an
 •	If any Error, correct it in code and execute again
 
 •	Verify the generated waveform using Tabulation and Model Waveform
-
+# PROGRAM:
+```
+Am=13.2;
+fm=1888;
+fs=188800;
+t=0:1/fs:3/fm;
+Ac=22.44;
+fc=18880;
+em1=Am*cos(2*3.14*fm*t);
+subplot(4,1,1);
+plot(t,em1);
+ec1=Ac*cos(2*3.14*fc*t);
+subplot(4,1,2);
+plot(t,ec1);
+em2=Am*sin(2*3.14*fm*t);
+ec2=Ac*sin(2*3.14*fc*t);
+eDSBSC1=em1.*ec1;
+eDSBSC2=em2.*ec2;
+eLSB=eDSBSC1+eDSBSC2;
+subplot(4,1,3);
+plot(t,eLSB);
+eUSB=eDSBSC1-eDSBSC2;
+subplot(4,1,4);
+plot(t,eUSB);
+```
 # MODEL GRAPH: 
 <img width="747" height="338" alt="image" src="https://github.com/user-attachments/assets/1293e0fa-4b3a-45f6-9514-294977ddaf36" />
 
